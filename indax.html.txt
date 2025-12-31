@@ -1,0 +1,94 @@
+!DOCTYPE html
+html lang=en
+head
+    meta charset=UTF-8
+    titleHappy New Year My Love ❤️title
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    style
+        body {
+            margin 0;
+            font-family 'Segoe UI', sans-serif;
+            background linear-gradient(135deg, #ff758c, #ff7eb3);
+            color white;
+            text-align center;
+        }
+        .container {
+            padding 40px 20px;
+        }
+        h1 {
+            font-size 2.8rem;
+            margin-bottom 10px;
+        }
+        h2 {
+            font-weight normal;
+            margin-bottom 30px;
+        }
+        .card {
+            background rgba(255, 255, 255, 0.15);
+            padding 30px;
+            border-radius 20px;
+            max-width 600px;
+            margin auto;
+            box-shadow 0 10px 25px rgba(0,0,0,0.2);
+        }
+        p {
+            font-size 1.1rem;
+            line-height 1.8;
+        }
+        .heart {
+            font-size 3rem;
+            animation beat 1s infinite;
+        }
+        @keyframes beat {
+            0%, 100% { transform scale(1); }
+            50% { transform scale(1.3); }
+        }
+        footer {
+            margin-top 40px;
+            font-size 0.9rem;
+            opacity 0.8;
+        }
+        button {
+            margin-top 25px;
+            padding 12px 25px;
+            border none;
+            border-radius 30px;
+            background white;
+            color #ff4d6d;
+            font-size 1rem;
+            cursor pointer;
+            font-weight bold;
+        }
+        buttonhover {
+            background #ffe3ea;
+        }
+    style
+head
+body
+
+div class=container
+    h1🎉 Happy New Year 2026 🎉h1
+    h2To My Beautiful Girlfriend 💕h2
+
+    div class=card
+        div class=heart❤️div
+        p
+            New year, new dreams, but my favorite part of every year is byoub 💖brbr
+            Thank you for making my life brighter, my days happier,  
+            and my heart fuller 😘brbr
+            I wish this new year brings us more love, more memories,  
+            and a lifetime of togetherness 💫
+        p
+
+        button onclick=alert('I Love You ❤️ Happy New Year 💕')
+            Click Me 😍
+        button
+    div
+
+    footer
+        pForever yours 💞p
+    footer
+div
+
+body
+html
